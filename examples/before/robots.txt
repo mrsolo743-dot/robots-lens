@@ -1,0 +1,29 @@
+# robots.txt книжного магазина — версия со стейджинга
+Disallow: /tmp/
+
+User-agent: *
+Disallow: /cart
+Disallow: /checkout
+Dissallow: /account
+Disallow: /search$
+Disallow: /admin
+Disallow: /admin/settings
+Disallow: /static/
+Disallow: /Catalog/old*
+Allow: /cart
+Noindex: /drafts/
+Crawl-delay: 10
+
+User-agent: Googlebot
+User-agent: Bingbot
+Disallow: /blog/drafts
+Allow: /blog/drafts
+Crawl-delay: fast
+
+User-agent: GPTBot
+
+User-agent: googlebot
+Disallow: /books/preview
+
+Host: books.example.com
+Sitemap: /sitemap_index.xml

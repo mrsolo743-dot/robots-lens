@@ -1,0 +1,21 @@
+{
+  "agents": [
+    "*",
+    "Googlebot",
+    "Bingbot"
+  ],
+  "base_url": "https://books.example.com",
+  "must_allow": [
+    "/",
+    "/books/war-and-peace",
+    "/blog/"
+  ],
+  "must_block": [
+    "/cart",
+    "/admin/",
+    "/account"
+  ],
+  "severity": {
+    "crawl-delay": "info"
+  }
+}

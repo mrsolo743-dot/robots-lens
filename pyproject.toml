@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robots-lens"
+version = "1.0.0"
+description = "Проверка robots.txt и карт сайта без сети: тестер URL по RFC 9309, линтер, валидатор sitemap, HTML-отчёт"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "mrsolo743-dot"}]
+keywords = ["robots.txt", "sitemap", "seo", "linter", "rfc9309", "crawler"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Environment :: Console",
+  "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "playwright>=1.40"]
+
+[project.scripts]
+robots-lens = "robots_lens.cli:main"
+
+[tool.setuptools]
+packages = ["robots_lens"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

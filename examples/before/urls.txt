@@ -1,0 +1,13 @@
+/
+/books/war-and-peace
+/books/preview/war-and-peace
+/blog/
+/blog/drafts/x
+/search
+/search?q=tolstoy
+/static/app.css
+/account
+/admin/settings
+/catalog/old/classics
+/catalog/old/bestsellers
+/tmp/cache

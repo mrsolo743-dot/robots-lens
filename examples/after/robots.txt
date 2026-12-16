@@ -1,0 +1,28 @@
+# robots.txt книжного магазина
+User-agent: *
+Disallow: /cart
+Disallow: /checkout
+Disallow: /account
+Disallow: /search
+Disallow: /admin
+Disallow: /catalog/old
+Allow: /catalog/old/bestsellers
+
+# Своя группа заменяет группу «*» целиком, поэтому общие правила повторены
+User-agent: Googlebot
+User-agent: Bingbot
+Disallow: /cart
+Disallow: /checkout
+Disallow: /account
+Disallow: /search
+Disallow: /admin
+Disallow: /catalog/old
+Allow: /catalog/old/bestsellers
+Disallow: /blog/drafts
+Disallow: /books/preview
+
+# Обучение моделей на наших текстах не разрешаем
+User-agent: GPTBot
+Disallow: /
+
+Sitemap: https://books.example.com/sitemap_index.xml
